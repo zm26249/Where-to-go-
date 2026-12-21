@@ -1,1 +1,50 @@
+body {
+  background-color: #f7f6f2;
+  color: #333333;
+  front-family: sans-serif;
+  test-align: center;
+  margin: 0;
+  padding: 50px 20px;
+}
 
+h1 {
+  front-size: 45px;
+  letter-spacing: 3px;
+  margin-top: 80px;
+}
+
+h2 {
+  front-size: 25px;
+  margin-top: 40px
+}
+
+p{
+  color: #777777;
+  margin-top: 25px;
+}
+
+button {
+  background-color: #333333;
+  color: white;
+  border: none;
+  pading: 15px　35px;
+  cursor: pointer;
+  front-size: 16px;
+}
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
