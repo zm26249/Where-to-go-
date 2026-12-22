@@ -36,8 +36,33 @@ function start1() {
  }
 
 // Q3の回答
-if (document.getElementById('q3a').checked)
+if (document.getElementById('q3a').checked) {
   answerA+;;
+} else if (document.getElementById('q2b').checked) {
+  answerB+;;
+} else if (document.getElementById('q2c').checked) {
+  answerC+;;
+} else if (document.getElementById('q2d').checked) {
+  answerD+;;
+} else {
+  alert('Q3に答えてね!');
+  return;
+}
+
+var result = ' ';
+
+if (answerA >= answerB && answerA >= answerC && answerA >= answerD ) {
+  result = 'カフェ・癒しタイプ';
+} else if (answerB >= answerC && answerB>= answerD) {
+  result = '自然・リフレッシュタイプ';
+} else if ( answerC >= answerD) {
+  result = 'ショッピング・街歩きタイプ';
+} else {
+  result = 'アクティブ・遊びタイプ';
+}
+
+document.getElementById('result').innerHTML = result;
+}
 
 
 
